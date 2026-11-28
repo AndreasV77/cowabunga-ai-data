@@ -1,0 +1,51 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://github.com/AndreasV77/cowabunga-ai-data/schema/entry.schema.json",
+  "title": "Cowabunga AI Data entry",
+  "type": "object",
+  "required": ["id", "term", "kind", "field", "area", "models", "meaning", "evidence", "refs", "visibility", "license"],
+  "properties": {
+    "id": {"type": "string", "pattern": "^[a-z0-9-]+:[a-z0-9-]+$", "description": "Stable ID: <source>:<slug> or own:<slug>. Renaming or removing an ID is a breaking change."},
+    "term": {"type": "string", "description": "Exact prompt text, tag or name."},
+    "kind": {"enum": ["term", "phrase", "tag", "guidance", "setting", "mechanism"]},
+    "field": {"enum": ["style", "exclude", "lyrics", "settings", "general"], "description": "Suno input the entry applies to; general = not field-specific."},
+    "area": {"enum": ["suno_application", "music_reference"]},
+    "category": {"type": ["string", "null"]},
+    "models": {"type": "array", "items": {"type": "string"}, "description": "Model scope; an empty list means unspecified, never inferred."},
+    "meaning": {"type": "string", "description": "One sentence."},
+    "use": {"type": "string"},
+    "caveat": {"type": "string"},
+    "alt": {"type": "array", "items": {"type": "string"}},
+    "evidence": {
+      "type": "object",
+      "required": ["origin"],
+      "properties": {
+        "origin": {"enum": ["external", "practitioner", "hypothesis"]},
+        "sources": {"type": "integer", "minimum": 1, "description": "Number of independent external sources (external only)."},
+        "status": {"type": ["string", "null"], "description": "External: publisher status. Practitioner: one of the marks confirmed, experience/hypothesis, single case, negative/retracted."},
+        "label": {"type": ["string", "null"], "description": "Publisher label, verbatim."},
+        "independently_verified": {"type": "boolean"},
+        "model_basis": {"type": "string"},
+        "test_count": {"type": ["integer", "null"]},
+        "context": {"type": ["string", "null"]},
+        "information_role": {"type": "string"},
+        "contributor": {"type": "string"},
+        "n": {"type": ["integer", "null"]}
+      }
+    },
+    "overlays": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["target", "relation"],
+        "properties": {
+          "target": {"type": "string"},
+          "relation": {"enum": ["confirms", "contradicts", "narrows", "extends"]}
+        }
+      }
+    },
+    "refs": {"type": "array", "items": {"type": ["object", "string"]}},
+    "visibility": {"enum": ["public", "personal", "private"]},
+    "license": {"type": "string", "description": "SPDX identifier of the strictest applicable license."}
+  }
+}

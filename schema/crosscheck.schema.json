@@ -1,0 +1,17 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Cowabunga AI Data crosscheck",
+  "type": "object",
+  "required": ["id", "topic", "assessment", "record_ids", "conclusion", "evidence_limit"],
+  "properties": {
+    "id": {"type": "string", "pattern": "^crosscheck:[a-z0-9-]+$"},
+    "topic": {"type": "string"},
+    "assessment": {"enum": ["complementary", "tension", "conflict", "agreement"], "description": "tension and conflict are shown as conflicts."},
+    "record_ids": {"type": "array", "items": {"type": "string"}},
+    "conclusion": {"type": "string"},
+    "evidence_limit": {"type": "string"},
+    "primary_links": {"type": "array", "items": {"type": "string"}},
+    "independent_test_confirmation": {"type": "boolean"},
+    "reviewed_on": {"type": ["string", "null"]}
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "band-manager",
+  "name": "Suno Band Manager",
+  "repository": "https://github.com/zarlor/suno-band-manager",
+  "revision": "73c52379833af51e9d3ce7731746d3bfff3f5266",
+  "license": "MIT",
+  "license_url": "https://opensource.org/license/mit",
+  "attribution": "suno-band-manager contributors (zarlor/suno-band-manager)",
+  "changes": "Selected source excerpts; added English explanatory adaptations, categories and explicit evidence limits; normalized recipe section order. No independent musical-effect verification. Source orientation and record-level model basis reviewed for the 0.4 V6 core; targeting is not test evidence. Foundation expansion 2026-10-27: selected missing vocabulary and scoped guidance; retained uncertainty, field distinctions and negation/tempo limitations. Previous selection archived; no independent effects verified. Converted to the Cowabunga AI Data JSONL format on 2026-11-28; wording, meanings, evidence labels and excerpts unchanged.",
+  "orientation": "mixed",
+  "orientation_excerpt": "Mac builds packages for Suno's **v6 family** — v6, v6-wild, and v6-mini — which replaced every earlier model on 2026-09-09. The v6 guidance in this release is a **preview**, compiled in v6's first week; expect it to firm up in the next major release. Retired model names (v4 through v5.5 Pro) are still recognized in older band profiles and songbook entries and flagged for update. See the [Suno Reference](src/skills/suno-agent-band-manager/references/SUNO-REFERENCE.md) for models, plans, and prompting, and the [Studio & Editor Reference](src/skills/suno-agent-band-manager/references/STUDIO-EDITOR-REFERENCE.md) for post-generation editing (Song Editor, Studio 2.0, stems, and more).",
+  "retrieved_at": "2026-10-26T06:01:03.041554+00:00",
+  "visibility": "public",
+  "files": {
+    "LICENSE": "1126322e2cc8d165adc4c792eeb195717de2bcc7b39be1ce77959d78e87ef685",
+    "README.md": "0400a40f5d32d8b92e3e577156141b069912a9e4b339a33c9fa3a724cc9a8027",
+    "src/skills/suno-lyric-transformer/references/metatag-reference.md": "95458c87932c93cb5f948d658245beac5b501f8f1074980921cb30977f441a40",
+    "src/skills/suno-style-prompt-builder/references/v6-build-core.md": "9d10e23cdb64cbddda72ee2c21354f0afe6b0891ddd3b4cf35bad2d20234b0db",
+    "src/skills/suno-style-prompt-builder/references/safety-tables.md": "786e6804dbd9f94e3c8540070a3de2f3c231939b087e6c2a70ef2885b24c324d",
+    "src/skills/suno-style-prompt-builder/references/research-sources.md": "54405afbbf0fb5bb99624bd1adeccb84d3a1ddf3da44500f25f697c27a840662"
+  },
+  "migrated_from": {
+    "repository": "https://github.com/AndreasV77/cowabunga-ai",
+    "curation": "curations/band-manager.json",
+    "curation_sha256": "1bc9695422688940db418718b5feed271bab623b5e268621214d03af5e943768"
+  },
+  "license_text": "MIT License\n\nCopyright (c) 2026\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n"
+}

@@ -1,0 +1,28 @@
+{
+  "id": "omt-v1",
+  "name": "Open Music Theory (first edition)",
+  "repository": "https://github.com/openmusictheory/openmusictheory.github.io",
+  "revision": "a907aa015f7ec54b925ddb070d2d36aecd0dc705",
+  "license": "CC-BY-SA-4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "attribution": "Original authors: Kris Shaffer, Bryn Hughes and Brian Moseley. Editors: Kris Shaffer and Robin Wharton. Publisher: Hybrid Pedagogy Publishing; Open Music Theory contributors.",
+  "changes": "Six selected text-only explanatory passages, with English labels, scoped meanings and evidence annotations added. These adaptations are licensed CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/ . Original authors/editors/publisher and exact source passages/versions are attributed in Source/citations. No figures, scores, recordings, third-party quotations or embedded software selected; no endorsement. This first-edition 2022 project is not represented as the current Pressbooks edition, whose selected direct page retrieval returned 403. No Suno effect, field or model scope inferred. Converted to the Cowabunga AI Data JSONL format on 2026-11-28; wording, meanings, evidence labels and excerpts unchanged.",
+  "orientation": "unspecified",
+  "orientation_excerpt": null,
+  "retrieved_at": "2026-11-01T14:54:47.603444+00:00",
+  "visibility": "personal",
+  "files": {
+    "README.md": "9a00749c6522fe9b95d47b8bfbd859c32a2073cb94a5e06770d18cf92f2460e5",
+    "about.md": "e3a0f451a8413999f938851aee2b156457ee3d01809ada8c35942cc7f55fa1d3",
+    "_config.yml": "79ec689b72d22c0edc67517788dc0ffe102fee8c20a5c1b4f32eb71846e455b8",
+    "_includes/footer.html": "23dc76aa165792081d12d42b52c2b4b5239e4127fce475b5b642ef2825420c39",
+    "harmonicFunctions.md": "41de31c1f1cb7fd4d8383643e1c6421ad93ef5c34bc090660689dc7f50af2d45",
+    "harmonicSyntax1.md": "9de2fc525a5a67b4b6c42977f999216e154a4e80a7890c19122c37e769dfb9c0",
+    "cadenceTypes.md": "0ffaa77b1d0dd586423262aab5f8816155a83e5dcb01eb6585316f093ce7984f"
+  },
+  "migrated_from": {
+    "repository": "https://github.com/AndreasV77/cowabunga-ai",
+    "curation": "curations/workflow/omt-v1-harmony.json",
+    "curation_sha256": "c1f2bac5023757004046c751db0ed5f341b7ee73c7253d87e989a570ee45a03f"
+  }
+}
