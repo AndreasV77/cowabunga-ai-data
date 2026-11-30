@@ -1,121 +1,185 @@
-Creative Commons Legal Code
+# Cowabunga AI Data Personal Use and Integration License
 
-CC0 1.0 Universal
+Version 1.0 — 2026-11-30
 
-    CREATIVE COMMONS CORPORATION IS NOT A LAW FIRM AND DOES NOT PROVIDE
-    LEGAL SERVICES. DISTRIBUTION OF THIS DOCUMENT DOES NOT CREATE AN
-    ATTORNEY-CLIENT RELATIONSHIP. CREATIVE COMMONS PROVIDES THIS
-    INFORMATION ON AN "AS-IS" BASIS. CREATIVE COMMONS MAKES NO WARRANTIES
-    REGARDING THE USE OF THIS DOCUMENT OR THE INFORMATION OR WORKS
-    PROVIDED HEREUNDER, AND DISCLAIMS LIABILITY FOR DAMAGES RESULTING FROM
-    THE USE OF THIS DOCUMENT OR THE INFORMATION OR WORKS PROVIDED
-    HEREUNDER.
+Copyright (c) 2026 AndreasV
+Licensor: AndreasV
+Integration permission requests: https://github.com/AndreasV77/cowabunga-ai-data/issues
 
-Statement of Purpose
+This license is the dataset counterpart of the Cowabunga AI Personal Use and
+Integration License 1.0 and follows the same terms, adapted to a dataset.
 
-The laws of most jurisdictions throughout the world automatically confer
-exclusive Copyright and Related Rights (defined below) upon the creator
-and subsequent owner(s) (each and all, an "owner") of an original work of
-authorship and/or a database (each, a "Work").
+It applies to the Licensor's own contributions to Cowabunga AI Data, only to
+the extent the Licensor holds the relevant rights: editorial meanings,
+categories, field and model-scope annotations, evidence annotations, editorial
+crosschecks, the selection and arrangement of entries, the structure and index,
+the schemas in schema/, the tooling in tools/ and the original documentation.
+Third-Party Material is excluded, including source excerpts and source-derived
+material. See NOTICE.md and the `license` field of each entry. Those materials
+retain their separate terms.
 
-Certain owners wish to permanently relinquish those rights to a Work for
-the purpose of contributing to a commons of creative, cultural and
-scientific works ("Commons") that the public can reliably and without fear
-of later claims of infringement build upon, modify, incorporate in other
-works, reuse and redistribute as freely as possible in any form whatsoever
-and for any purposes, including without limitation commercial purposes.
-These owners may contribute to the Commons to promote the ideal of a free
-culture and the further production of creative, cultural and scientific
-works, or to gain reputation or greater distribution for their Work in
-part through the use and efforts of others.
+Versions of this dataset published before this license took effect (version
+0.1.0, commit ff22b22, 2026-11-28) were dedicated under CC0 1.0. That dedication
+is irrevocable for those versions and is not affected by this license.
 
-For these and/or other purposes and motivations, and without any
-expectation of additional consideration or compensation, the person
-associating CC0 with a Work (the "Affirmer"), to the extent that he or she
-is an owner of Copyright and Related Rights in the Work, voluntarily
-elects to apply CC0 to the Work and publicly distribute the Work under its
-terms, with knowledge of his or her Copyright and Related Rights in the
-Work and the meaning and intended legal effect of CC0 on those rights.
+By exercising permissions granted by this license, You accept its terms.
+No acceptance is required to exercise rights available independently of this license.
 
-1. Copyright and Related Rights. A Work made available under CC0 may be
-protected by copyright and related or neighboring rights ("Copyright and
-Related Rights"). Copyright and Related Rights include, but are not
-limited to, the following:
+## 1. Definitions and scope
 
-  i. the right to reproduce, adapt, distribute, perform, display,
-     communicate, and translate a Work;
- ii. moral rights retained by the original author(s) and/or performer(s);
-iii. publicity and privacy rights pertaining to a person's image or
-     likeness depicted in a Work;
- iv. rights protecting against unfair competition in regards to a Work,
-     subject to the limitations in paragraph 4(a), below;
-  v. rights protecting the extraction, dissemination, use and reuse of data
-     in a Work;
- vi. database rights (such as those arising under Directive 96/9/EC of the
-     European Parliament and of the Council of 11 March 1996 on the legal
-     protection of databases, and under any national implementation
-     thereof, including any amended or successor version of such
-     directive); and
-vii. other similar, equivalent or corresponding rights throughout the
-     world based on applicable law or treaty, and any national
-     implementations thereof.
+**Licensor** means the person or entity identified as the licensing rights holder
+in the license notice accompanying the Dataset.
 
-2. Waiver. To the greatest extent permitted by, but not in contravention
-of, applicable law, Affirmer hereby overtly, fully, permanently,
-irrevocably and unconditionally waives, abandons, and surrenders all of
-Affirmer's Copyright and Related Rights and associated claims and causes
-of action, whether now known or unknown (including existing as well as
-future claims and causes of action), in the Work (i) in all territories
-worldwide, (ii) for the maximum duration provided by applicable law or
-treaty (including future time extensions), (iii) in any current or future
-medium and for any number of copies, and (iv) for any purpose whatsoever,
-including without limitation commercial, advertising or promotional
-purposes (the "Waiver"). Affirmer makes the Waiver for the benefit of each
-member of the public at large and to the detriment of Affirmer's heirs and
-successors, fully intending that such Waiver shall not be subject to
-revocation, rescission, cancellation, termination, or any other legal or
-equitable action to disrupt the quiet enjoyment of the Work by the public
-as contemplated by Affirmer's express Statement of Purpose.
+**Dataset** means the Licensor's own contributions listed above, in this
+repository and in exports built from it, including modified versions, extracts
+and derived datasets that reproduce a substantial part of them. It includes only
+rights the Licensor is entitled to license, including copyright in selection and
+arrangement and, where applicable, database rights. Third-Party Material is excluded.
 
-3. Public License Fallback. Should any part of the Waiver for any reason
-be judged legally invalid or ineffective under applicable law, then the
-Waiver shall be preserved to the maximum extent permitted taking into
-account Affirmer's express Statement of Purpose. In addition, to the
-extent the Waiver is so judged Affirmer hereby grants to each affected
-person a royalty-free, non transferable, non sublicensable, non exclusive,
-irrevocable and unconditional license to exercise Affirmer's Copyright and
-Related Rights in the Work (i) in all territories worldwide, (ii) for the
-maximum duration provided by applicable law or treaty (including future
-time extensions), (iii) in any current or future medium and for any number
-of copies, and (iv) for any purpose whatsoever, including without
-limitation commercial, advertising or promotional purposes (the
-"License"). The License shall be deemed effective as of the date CC0 was
-applied by Affirmer to the Work. Should any part of the License for any
-reason be judged legally invalid or ineffective under applicable law, such
-partial invalidity or ineffectiveness shall not invalidate the remainder
-of the License, and in such case Affirmer hereby affirms that he or she
-will not (i) exercise any of his or her remaining Copyright and Related
-Rights in the Work or (ii) assert any associated claims and causes of
-action with respect to the Work, in either case contrary to Affirmer's
-express Statement of Purpose.
+**You** means an individual exercising the permissions below. A company,
+organization or other entity does not receive a license under the individual-use
+grant merely because its employees or users are individuals.
 
-4. Limitations and Disclaimers.
+**Personal Use** means using the Dataset for Your own individual workflows,
+including writing, prompting, creating, publishing and monetizing Your own
+creative work. It includes attaching exports to Your own chats and projects,
+loading the Dataset into Your own assistants, skills, plugins, agents and MCP
+clients, and running it on a machine or private server under Your control.
+Personal Use does not include making the Dataset or its contents available to
+other users, operating it for an organization, or incorporating it into a
+product or service offered to others. A service used privately as a client or
+infrastructure does not, by that fact alone, become an integration offered to others.
 
- a. No trademark or patent rights held by Affirmer are waived, abandoned,
-    surrendered, licensed or otherwise affected by this document.
- b. Affirmer offers the Work as-is and makes no representations or
-    warranties of any kind concerning the Work, express, implied,
-    statutory or otherwise, including without limitation warranties of
-    title, merchantability, fitness for a particular purpose, non
-    infringement, or the absence of latent or other defects, accuracy, or
-    the present or absence of errors, whether or not discoverable, all to
-    the greatest extent permissible under applicable law.
- c. Affirmer disclaims responsibility for clearing rights of other persons
-    that may apply to the Work or any use thereof, including without
-    limitation any person's Copyright and Related Rights in the Work.
-    Further, Affirmer disclaims responsibility for obtaining any necessary
-    consents, permissions or other rights required for any use of the
-    Work.
- d. Affirmer understands and acknowledges that Creative Commons is not a
-    party to this document and has no duty or obligation with respect to
-    this CC0 or use of the Work.
+**Third-Party Material** means material governed by separate rights or terms,
+including source excerpts, source-derived adaptations, recipes and other
+separately licensed components. Inclusion in this repository, a database or an
+export does not change those terms. Where an upstream license requires
+adaptations to carry the same license (for example CC BY-SA 4.0), those
+adaptations keep that license.
+
+## 2. Free individual-use permission
+
+Subject to these terms, the Licensor grants You a worldwide, non-exclusive,
+royalty-free permission to obtain, copy for Your own devices and backups, study,
+search, transform and modify the Dataset solely for Personal Use.
+
+Keep applicable copyright, license and third-party notices in Your copies.
+You do not have to publish Your private modifications. This permission does
+not require a subscription, registration, royalty or share of Your earnings.
+
+## 3. Creative work and outputs
+
+You may publish, perform, distribute, license and sell Your own prompts, lyrics,
+music, recordings and other creative work made using the Dataset. Monetizing
+that work, including through streaming, sales or commissions for creative work,
+does not itself require separate permission under this license. No mandatory
+Cowabunga AI Data credit or revenue share is imposed on that work.
+
+The Licensor claims no ownership in Your creative work merely because You used
+the Dataset. This provision does not establish copyright in an output or grant
+rights belonging to a model provider, source author or other third party.
+
+Third-Party Material copied into an output or export retains its own terms.
+Calling something an output does not authorize redistribution of the Dataset,
+a substantial part of it, or a modified or derived dataset.
+
+## 4. Uses requiring separate written permission
+
+Except where an independent permission or applicable law permits otherwise,
+this license does not authorize You to:
+
+- incorporate the Dataset, a substantial part of it or a derived dataset into a
+  platform, application, plugin, hosted agent, shared MCP service, bot, shared
+  custom assistant, product or organizational workflow used by others, including
+  as system prompts, knowledge files, retrieval indexes or other context material;
+- operate a service for other users that searches, selects, returns or otherwise
+  makes the Dataset's contents available, whether publicly accessible,
+  invitation-only, paid or free;
+- sell, rent, sublicense, bundle or otherwise distribute the Dataset, modified
+  versions or derived datasets, except for the repository-hosting permissions in
+  section 5;
+- use the Dataset to train or fine-tune a model, or to build an index or
+  embedding store, that is offered to or used by others;
+- offer access to the Dataset as a paid feature, subscription benefit,
+  advertising-supported feature or other part of a monetized offering.
+
+These uses require prior written permission from the Licensor. Permission may
+be refused or offered under a separate agreement. A request, discussion, public
+issue, attribution, disclosure or silence is not permission. An agreement must
+expressly authorize the relevant use. This applies regardless of whether the
+offering earns money or the Dataset is a small part of it.
+
+Sharing completed creative work under section 3 is distinct from providing the
+Dataset to others. Linking to the authorized repository or recommending the
+Dataset does not, by itself, require integration permission.
+
+Making contents available includes enabling other users to request, query or
+invoke them through a website, API, MCP endpoint, bot, agent, shared assistant or
+other intermediary. This restriction does not depend on exposing the original
+files, the Dataset's name or a substantial portion of its entries at once.
+Returning only generated results does not by itself exempt a service that draws
+on the Dataset for other users. An individual creator's use of the Dataset to
+prepare and deliver completed creative work, including a commissioned prompt,
+lyric or song, remains allowed by section 3.
+
+## 5. Public source hosting
+
+This license does not retract or restrict rights independently granted through
+the terms governing publication on the repository's hosting service, including
+viewing and forking through that service's functionality. Such rights are
+governed by those terms. This section does not independently authorize operating
+the Dataset for others, external redistribution or product integration.
+
+## 6. Third-party rights and independent work
+
+Third-Party Material remains governed exclusively by its applicable separate
+terms for the rights those terms grant. Consult NOTICE.md, the source manifests
+in sources/ and the `license` field of each entry. No approval requirement in
+this license applies to exercising those independently granted rights, including
+obtaining the same material directly from its upstream source. Where an entry
+combines the Licensor's contributions and Third-Party Material, this license
+applies only to the Licensor's portion; the third-party permissions remain available.
+
+In particular, this license does not impose additional restrictions on material
+licensed under CC BY 4.0, CC BY-SA 4.0, MIT, CC0 or another upstream license.
+Attribution, license links, change notices and other applicable upstream
+obligations remain.
+
+No exclusive rights are claimed over musical vocabulary, individual terms, facts,
+general ideas, methods, unprotected elements or independently compiled datasets.
+Nothing here limits exceptions, limitations or other permissions provided by
+applicable law. No trademark right or endorsement is granted.
+
+## 7. Duration and non-compliance
+
+For a Dataset version received under this license, the section 2 permission
+continues for the duration of the licensed rights while You comply with these
+terms. The Licensor will not revoke a compliant Personal Use grant merely because
+a later version is released under different terms.
+
+If You breach these terms, rights granted by this license terminate. They are
+automatically reinstated if You cure the breach within 30 days after discovering
+it, or may be reinstated by the Licensor in writing. Reinstatement does not
+retroactively authorize an unapproved integration or waive claims arising from
+the breach. Termination does not affect separate upstream permissions or the
+permitted exploitation of creative work already made under section 3.
+
+## 8. Availability, warranty and liability
+
+The Dataset is provided without a promise of continued hosting, maintenance,
+support, accuracy, completeness or any particular creative or technical result.
+To the extent permitted by applicable law, it is provided as is, without
+warranties, and the Licensor excludes liability arising from its use.
+
+These exclusions do not apply where exclusion is prohibited by mandatory law,
+including any non-excludable liability for intentional misconduct, gross
+negligence, injury to life, body or health, fraud or mandatory product liability.
+Nothing in this license removes non-waivable statutory rights.
+
+## 9. Reserved rights and separate agreements
+
+Rights not granted here remain reserved to their respective holders. This
+license does not permit You to grant integration licenses on the Licensor's
+behalf. A separate written agreement may grant additional rights over material
+for which its parties have sufficient authority; it does not replace third-party
+permissions or obligations.

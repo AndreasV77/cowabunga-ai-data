@@ -1,0 +1,57 @@
+name: License or integration request
+description: Ask for permission to use the dataset in a tool, service, bot, product or redistribution.
+title: "[License] "
+labels: ["license-request"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Personal use needs no request (see LICENSE, sections 2 and 3).
+        Opening this issue is not permission. Only an affirmative written authorization
+        from AndreasV grants additional rights. Do not post credentials or confidential material.
+  - type: input
+    id: project
+    attributes:
+      label: Project or tool
+      description: Name and link, if public.
+    validations:
+      required: true
+  - type: textarea
+    id: use
+    attributes:
+      label: How the dataset would be used
+      description: For example system prompt, knowledge files, retrieval index, MCP service, bot, redistribution, training.
+    validations:
+      required: true
+  - type: dropdown
+    id: scope
+    attributes:
+      label: Which part of the dataset
+      options:
+        - Whole dataset
+        - Selected entries or sources
+        - Crosschecks only
+        - Schema or tooling only
+    validations:
+      required: true
+  - type: textarea
+    id: audience
+    attributes:
+      label: Who can use it, and how is it offered
+      description: Public, invitation-only, community members, organization; free or paid; approximate number of users.
+    validations:
+      required: true
+  - type: dropdown
+    id: commercial
+    attributes:
+      label: Commercial
+      options:
+        - "No"
+        - "Yes"
+        - Not yet decided
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Anything else

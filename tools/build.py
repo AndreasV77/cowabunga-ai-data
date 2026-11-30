@@ -279,8 +279,10 @@ def render_markdown(title, dataset, entries, crosschecks, vault_conflicts):
 
 def render_notice(sources, include):
     out = ["# Notices", "",
-           "Cowabunga AI Data's own contributions (editorial meanings, structure, index, "
-           "schema, tooling) are dedicated to the public domain under CC0 1.0. "
+           "Cowabunga AI Data's own contributions (editorial meanings, annotations, crosschecks, "
+           "selection, structure, index, schema, tooling) are licensed under the Cowabunga AI "
+           "Data Personal Use and Integration License 1.0, see LICENSE. Version 0.1.0 was "
+           "published under CC0 1.0. "
            "Third-party material keeps its own license; the obligations below apply to it. "
            "No endorsement by any source is implied. Not affiliated with Suno.", ""]
     for sid in sorted(sources):
