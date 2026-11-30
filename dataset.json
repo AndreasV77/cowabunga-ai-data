@@ -1,9 +1,9 @@
 {
   "id": "cowabunga-ai-data",
   "name": "Cowabunga AI Data",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "schema_version": "0.1",
-  "license": "CC0-1.0",
+  "license": "LicenseRef-Cowabunga-AI-Data-PUIL-1.0",
   "description": "Compact, source-bound reference vocabulary for Suno prompting in song-writing chats. External sources only; no independent tests of Suno behaviour.",
   "homepage": "https://github.com/AndreasV77/cowabunga-ai-data"
 }

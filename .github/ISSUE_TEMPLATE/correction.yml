@@ -1,0 +1,26 @@
+name: Correction
+description: Report a wrong or outdated entry, a broken source reference or a license error.
+title: "[Correction] "
+labels: ["correction"]
+body:
+  - type: input
+    id: entry
+    attributes:
+      label: Entry ID
+      description: Format <source>:<slug>
+      placeholder: cookbook:soft-upright-bass
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What is wrong
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence
+      description: Link to the current source text or another verifiable reference. Personal listening impressions alone do not change an entry.
+    validations:
+      required: true

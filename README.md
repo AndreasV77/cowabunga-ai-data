@@ -9,8 +9,10 @@ of [Cowabunga AI](https://github.com/AndreasV77/cowabunga-ai).
 
 ## Status and support
 
-Provided **as is, without support**. There is no issue tracker and no contact channel
-for this dataset. Use it, fork it, adapt it, as the licenses below allow.
+Provided **as is, without support**. [Issues](https://github.com/AndreasV77/cowabunga-ai-data/issues)
+are open for three things only, each with its own form: license and integration requests,
+source suggestions, and corrections of existing entries. Questions about prompting or
+help with individual songs are not answered there.
 
 Nothing in this dataset is an independent test of Suno behaviour. Entries carry the
 publisher's own labels (for example `working_hypothesis`, `source_claim`) verbatim;
@@ -50,7 +52,20 @@ The Markdown export is meant to be attached to a chat or a project as reference 
 
 ## Licenses
 
-- Cowabunga AI Data's own contributions (editorial meanings, structure, schema, tooling):
-  **CC0 1.0**, see `LICENSE`.
+- Cowabunga AI Data's own contributions (editorial meanings, annotations, crosschecks,
+  selection and structure, schema, tooling): **Cowabunga AI Data Personal Use and
+  Integration License 1.0**, see `LICENSE`. Same terms as
+  [Cowabunga AI](https://github.com/AndreasV77/cowabunga-ai/blob/master/LICENSE),
+  adapted to a dataset. Source-available, not an open-data license.
+- Free: personal use, private modifications, attaching exports to your own chats,
+  projects and assistants, and publishing and monetizing your own creative work.
+- Prior written permission required: putting the dataset or a substantial part of it
+  into a tool, bot, MCP service, shared assistant, product or training set used by
+  others, and redistributing it, including free offerings. Ask through
+  [Issues](https://github.com/AndreasV77/cowabunga-ai-data/issues) with the
+  license request form. Opening an issue is not permission.
 - Third-party excerpts and their adaptations keep their source license; each entry states
-  it in `license`, obligations are listed in `NOTICE.md`.
+  it in `license`, obligations are listed in `NOTICE.md`. Those permissions are not
+  restricted by our license.
+- Version 0.1.0 (2026-11-28) was published under CC0 1.0. That dedication stays valid
+  for that version; later versions use the license above.

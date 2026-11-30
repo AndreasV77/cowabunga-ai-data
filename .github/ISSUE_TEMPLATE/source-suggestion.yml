@@ -1,0 +1,34 @@
+name: Source suggestion
+description: Suggest an external, openly licensed source for the dataset.
+title: "[Source] "
+labels: ["source-suggestion"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Only external sources with a clear license that allows reuse are considered.
+        Personal experience reports are not included in this dataset.
+  - type: input
+    id: url
+    attributes:
+      label: Source URL
+    validations:
+      required: true
+  - type: input
+    id: license
+    attributes:
+      label: License of the source
+      description: As stated by the publisher, with a link if possible.
+    validations:
+      required: true
+  - type: input
+    id: models
+    attributes:
+      label: Suno model versions the source claims to cover
+      description: Leave empty if the source names none.
+  - type: textarea
+    id: why
+    attributes:
+      label: What it would add
+    validations:
+      required: true
